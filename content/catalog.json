@@ -1,0 +1,1477 @@
+[
+{
+"grade": "초급",
+"subject": "수학",
+"no": 1,
+"area": "도형과 측정",
+"title": "빨대 다리",
+"concept": "세 변이 정해지면 삼각형은 모양이 변하지 않는다",
+"deck": "cho"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 2,
+"area": "수와 연산",
+"title": "간식 나누기",
+"concept": "최대공약수만큼 모둠을 짜면 남김없이 똑같이 나뉜다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 3,
+"area": "변화와 관계",
+"title": "주스 비율",
+"concept": "비가 같으면 맛이 같다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 4,
+"area": "자료와 가능성",
+"title": "줄넘기 평균",
+"concept": "인원이 다르면 합계가 아니라 평균으로 견준다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 5,
+"area": "수와 연산",
+"title": "피자 나눗셈",
+"concept": "분수로 나누기는 나누는 수가 몇 번 들어가는지 세는 일이다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 6,
+"area": "수와 연산",
+"title": "어림 장보기",
+"concept": "올림으로 어림하면 실제 값보다 모자라지 않는다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 7,
+"area": "변화와 관계",
+"title": "탁자 의자",
+"concept": "두 양 사이의 대응 규칙을 식으로 나타낼 수 있다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 8,
+"area": "변화와 관계",
+"title": "소풍 지도",
+"concept": "축척으로 지도 위 거리를 실제 거리로 바꾼다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 9,
+"area": "도형과 측정",
+"title": "텃밭 넓이",
+"concept": "둘레가 같아도 넓이는 다를 수 있다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 10,
+"area": "도형과 측정",
+"title": "상자 부피",
+"concept": "직육면체의 부피는 가로×세로×높이다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 11,
+"area": "자료와 가능성",
+"title": "키 그래프",
+"concept": "시간에 따른 변화는 꺾은선그래프가 잘 보여 준다"
+},
+{
+"grade": "초급",
+"subject": "수학",
+"no": 12,
+"area": "자료와 가능성",
+"title": "당번 제비뽑기",
+"concept": "가능성은 경우의 수로 따져 볼 수 있다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 1,
+"area": "수와 연산",
+"title": "의자 배치",
+"concept": "자연수는 소인수의 곱으로 한 가지로만 나타난다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 2,
+"area": "수와 연산",
+"title": "냉동실 온도",
+"concept": "음수를 쓰면 기준보다 낮은 양을 셈할 수 있다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 3,
+"area": "수와 연산",
+"title": "3분의 1 계산기",
+"concept": "순환소수는 분수로 나타낼 수 있다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 4,
+"area": "변화와 관계",
+"title": "요금제 그래프",
+"concept": "두 일차함수의 그래프가 만나는 점에서 크기가 바뀐다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 5,
+"area": "변화와 관계",
+"title": "문구점 셈",
+"concept": "연립방정식으로 모르는 두 값을 함께 구한다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 6,
+"area": "변화와 관계",
+"title": "공 던지기",
+"concept": "이차함수의 그래프는 꼭짓점에서 가장 높다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 7,
+"area": "도형과 측정",
+"title": "사다리 거리",
+"concept": "직각삼각형에서 빗변의 제곱은 두 변 제곱의 합이다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 8,
+"area": "도형과 측정",
+"title": "그림자 높이",
+"concept": "닮은 삼각형은 대응하는 변의 비가 같다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 9,
+"area": "도형과 측정",
+"title": "원뿔 컵",
+"concept": "원뿔의 부피는 같은 밑면·높이 원기둥의 3분의 1이다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 10,
+"area": "자료와 가능성",
+"title": "용돈 중앙값",
+"concept": "한쪽으로 쏠린 자료는 평균보다 중앙값이 대표한다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 11,
+"area": "자료와 가능성",
+"title": "기온과 판매",
+"concept": "산점도로 두 양의 관계를 볼 수 있지만, 관계가 곧 원인은 아니다"
+},
+{
+"grade": "중급",
+"subject": "수학",
+"no": 12,
+"area": "자료와 가능성",
+"title": "주사위 게임",
+"concept": "확률이 같아야 공정한 게임이다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 1,
+"area": "물질",
+"title": "가루 음료",
+"concept": "따뜻한 물에서 더 많이, 더 빨리 녹는다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 2,
+"area": "운동과 에너지",
+"title": "그림자 시계",
+"concept": "빛은 곧게 나아가 물체 뒤에 그림자를 만든다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 3,
+"area": "운동과 에너지",
+"title": "장난감 차 경주",
+"concept": "빠르기는 같은 거리를 간 시간으로 견준다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 4,
+"area": "운동과 에너지",
+"title": "자석 정리함",
+"concept": "자석은 철로 된 물체를 끌어당긴다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 5,
+"area": "물질",
+"title": "얼음 지키기",
+"concept": "열이 잘 통하지 않는 것으로 감싸면 얼음이 늦게 녹는다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 6,
+"area": "물질",
+"title": "흙탕물 거르기",
+"concept": "알갱이 크기가 다른 혼합물은 거름으로 나눌 수 있다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 7,
+"area": "생명",
+"title": "콩나물 키우기",
+"concept": "다른 조건은 같게 두고 하나만 바꿔야 까닭을 알 수 있다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 8,
+"area": "생명",
+"title": "교실 화분",
+"concept": "식물은 잎으로 물을 내보낸다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 9,
+"area": "생명",
+"title": "곰팡이 빵",
+"concept": "곰팡이는 따뜻하고 축축한 곳에서 잘 자란다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 10,
+"area": "지구와 우주",
+"title": "달 모양 일기",
+"concept": "달의 모양은 약 한 달을 주기로 바뀐다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 11,
+"area": "지구와 우주",
+"title": "빗물 통",
+"concept": "강수량은 일정한 넓이에 내린 비의 깊이로 잰다"
+},
+{
+"grade": "초급",
+"subject": "과학",
+"no": 12,
+"area": "지구와 우주",
+"title": "운동장 흙",
+"concept": "알갱이가 큰 흙일수록 물이 잘 빠진다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 1,
+"area": "운동과 에너지",
+"title": "도시락 보온",
+"concept": "공기층은 열의 이동을 막는다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 2,
+"area": "운동과 에너지",
+"title": "자전거 브레이크",
+"concept": "마찰력은 맞닿은 면의 상태에 따라 달라진다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 3,
+"area": "운동과 에너지",
+"title": "교실 전기",
+"concept": "전력량은 소비 전력 × 사용 시간이다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 4,
+"area": "물질",
+"title": "녹슨 자전거",
+"concept": "철은 산소와 물을 만나 녹이 슨다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 5,
+"area": "물질",
+"title": "지시약 실험",
+"concept": "지시약의 색으로 산성과 염기성을 가린다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 6,
+"area": "물질",
+"title": "김장 소금",
+"concept": "농도가 다른 두 용액 사이에서 물이 옮겨 간다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 7,
+"area": "생명",
+"title": "손 씻기",
+"concept": "비누로 씻으면 손의 미생물이 줄어든다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 8,
+"area": "생명",
+"title": "운동과 맥박",
+"concept": "운동하면 산소를 더 쓰기 위해 심장이 빨리 뛴다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 9,
+"area": "생명",
+"title": "수조 광합성",
+"concept": "식물은 빛을 받아 산소를 만든다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 10,
+"area": "지구와 우주",
+"title": "교실 결로",
+"concept": "공기가 이슬점 아래로 식으면 물방울이 맺힌다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 11,
+"area": "지구와 우주",
+"title": "지진 대피",
+"concept": "지진파는 P파가 먼저, S파가 나중에 온다"
+},
+{
+"grade": "중급",
+"subject": "과학",
+"no": 12,
+"area": "지구와 우주",
+"title": "계절 그림자",
+"concept": "계절에 따라 태양 고도가 달라진다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 1,
+"area": "매체",
+"title": "후기 출처",
+"concept": "믿을 만한 정보는 출처를 확인할 수 있다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 2,
+"area": "듣기·말하기",
+"title": "학급 회의",
+"concept": "제안은 까닭과 함께 말해야 받아들여진다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 3,
+"area": "듣기·말하기",
+"title": "30초 발표",
+"concept": "요약은 중요한 것만 남기는 일이다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 4,
+"area": "읽기",
+"title": "광고 읽기",
+"concept": "글에는 사실과 의견이 섞여 있다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 5,
+"area": "읽기",
+"title": "설명서 읽기",
+"concept": "차례를 나타내는 말이 순서를 알려 준다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 6,
+"area": "쓰기",
+"title": "건의하는 글",
+"concept": "건의는 문제, 까닭, 해결 방법을 함께 쓴다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 7,
+"area": "쓰기",
+"title": "관찰 기록",
+"concept": "관찰 기록에는 언제, 무엇을, 얼마나를 적는다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 8,
+"area": "문법",
+"title": "높임말",
+"concept": "높임 표현은 듣는 사람과 말하는 대상에 따라 달라진다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 9,
+"area": "문법",
+"title": "되와 돼",
+"concept": "'돼'는 '되어'를 줄인 말이다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 10,
+"area": "문학",
+"title": "주인공의 선택",
+"concept": "인물의 마음은 말과 행동에서 근거를 찾는다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 11,
+"area": "문학",
+"title": "시 속 비유",
+"concept": "비유는 닮은 점으로 대상을 새롭게 보여 준다"
+},
+{
+"grade": "초급",
+"subject": "국어",
+"no": 12,
+"area": "매체",
+"title": "편집된 사진",
+"concept": "사진도 고르고 자른 결과다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 1,
+"area": "듣기·말하기",
+"title": "토론 반론",
+"concept": "반론은 상대 근거의 빈 곳을 짚어야 한다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 2,
+"area": "듣기·말하기",
+"title": "면담 질문",
+"concept": "열린 질문이 더 많은 정보를 끌어낸다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 3,
+"area": "읽기",
+"title": "통계 기사",
+"concept": "표본이 전체를 대표하는지 따져야 한다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 4,
+"area": "읽기",
+"title": "숨은 전제",
+"concept": "주장은 말하지 않은 전제 위에 서 있다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 5,
+"area": "쓰기",
+"title": "학교 건의문",
+"concept": "설득하는 글은 읽는 사람의 이익으로 말한다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 6,
+"area": "쓰기",
+"title": "보고서 인용",
+"concept": "인용은 출처를 밝혀야 다시 확인할 수 있다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 7,
+"area": "문법",
+"title": "문장 호응",
+"concept": "주어와 서술어가 호응해야 뜻이 바르다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 8,
+"area": "문법",
+"title": "중의적 문장",
+"concept": "한 문장이 두 뜻으로 읽힐 수 있다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 9,
+"area": "문학",
+"title": "소설 시점",
+"concept": "서술자의 위치가 독자가 아는 것을 정한다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 10,
+"area": "문학",
+"title": "시조 해석",
+"concept": "해석은 작품 안의 근거로 받쳐야 한다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 11,
+"area": "매체",
+"title": "AI 요약 검증",
+"concept": "요약은 원문과 대조해야 믿을 수 있다"
+},
+{
+"grade": "중급",
+"subject": "국어",
+"no": 12,
+"area": "매체",
+"title": "광고 속 숫자",
+"concept": "숫자는 기준이 함께 있어야 뜻을 가진다"
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 1,
+"area": "표현",
+"title": "Recycling",
+"concept": "Recycling saves resources."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 2,
+"area": "표현",
+"title": "Save Water",
+"concept": "Small habits save water."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 3,
+"area": "표현",
+"title": "Class Rules",
+"concept": "Clear rules help everyone."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 4,
+"area": "이해",
+"title": "Lunch Menu",
+"concept": "Labels tell us what is in food."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 5,
+"area": "이해",
+"title": "Weather Report",
+"concept": "Forecasts help us plan."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 6,
+"area": "이해",
+"title": "Lost Pet Poster",
+"concept": "Posters give key facts first."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 7,
+"area": "표현",
+"title": "My Favorite Book",
+"concept": "A reason makes a choice clear."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 8,
+"area": "표현",
+"title": "Healthy Snack",
+"concept": "Fruit is a better snack than candy."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 9,
+"area": "이해",
+"title": "Signs Around Us",
+"concept": "Signs keep us safe."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 10,
+"area": "이해",
+"title": "Recipe Steps",
+"concept": "Steps must come in order."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 11,
+"area": "표현",
+"title": "Plant Diary",
+"concept": "Plants need water and light."
+},
+{
+"grade": "초급",
+"subject": "영어",
+"no": 12,
+"area": "표현",
+"title": "Kind Words",
+"concept": "Kind words make friends feel safe."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 1,
+"area": "이해",
+"title": "Product Reviews",
+"concept": "Reviews need checking before we trust them."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 2,
+"area": "이해",
+"title": "Reading a Graph",
+"concept": "A graph’s title and axes come first."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 3,
+"area": "이해",
+"title": "Instructions",
+"concept": "Imperatives tell steps clearly."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 4,
+"area": "이해",
+"title": "News Headlines",
+"concept": "Headlines leave out details."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 5,
+"area": "이해",
+"title": "Science Article",
+"concept": "Results need methods to be trusted."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 6,
+"area": "이해",
+"title": "Travel Plan",
+"concept": "Details make a plan work."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 7,
+"area": "표현",
+"title": "Club Proposal",
+"concept": "A proposal shows a problem and a benefit."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 8,
+"area": "표현",
+"title": "Email to a Teacher",
+"concept": "Polite emails state the request first."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 9,
+"area": "표현",
+"title": "School Trip Vote",
+"concept": "A choice needs reasons and examples."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 10,
+"area": "표현",
+"title": "Less Plastic",
+"concept": "Reusable bottles cut waste."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 11,
+"area": "표현",
+"title": "Self-Introduction",
+"concept": "Experience proves interest."
+},
+{
+"grade": "중급",
+"subject": "영어",
+"no": 12,
+"area": "표현",
+"title": "Debate Opening",
+"concept": "A strong opening states a clear claim."
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 1,
+"area": "지리",
+"title": "동네 지도",
+"concept": "지도는 기호와 방위로 위치를 알려 준다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 2,
+"area": "지리",
+"title": "고장의 날씨",
+"concept": "기후가 다르면 생활 모습도 다르다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 3,
+"area": "지리",
+"title": "시장 가는 길",
+"concept": "사람이 모이는 곳은 교통과 이어진다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 4,
+"area": "역사",
+"title": "한글 창제",
+"concept": "기록은 그 시대의 까닭을 알려 준다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 5,
+"area": "역사",
+"title": "거북선 기록",
+"concept": "역사는 남은 자료로 확인한다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 6,
+"area": "역사",
+"title": "우리 동네 옛이름",
+"concept": "땅 이름에는 옛 생활이 남아 있다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 7,
+"area": "일반사회",
+"title": "학급 예산",
+"concept": "자원이 한정되면 고르고 포기해야 한다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 8,
+"area": "일반사회",
+"title": "다수결",
+"concept": "다수결은 소수 의견을 들은 뒤에 한다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 9,
+"area": "일반사회",
+"title": "공원 규칙",
+"concept": "규칙은 모두의 권리를 지키려고 만든다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 10,
+"area": "일반사회",
+"title": "가게 가격",
+"concept": "사려는 사람이 많으면 값이 오른다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 11,
+"area": "지리",
+"title": "쓰레기 지도",
+"concept": "문제가 생기는 곳을 지도로 보면 까닭이 보인다"
+},
+{
+"grade": "초급",
+"subject": "사회",
+"no": 12,
+"area": "역사",
+"title": "할머니의 학교",
+"concept": "같은 학교도 시대마다 모습이 다르다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 1,
+"area": "지리",
+"title": "폭염 지도",
+"concept": "도시는 열섬 때문에 주변보다 덥다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 2,
+"area": "지리",
+"title": "인구 그래프",
+"concept": "인구 구조는 지역의 필요를 바꾼다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 3,
+"area": "지리",
+"title": "물건의 여행",
+"concept": "상품은 여러 나라를 거쳐 만들어진다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 4,
+"area": "역사",
+"title": "실록 읽기",
+"concept": "1차 사료와 2차 자료를 가려야 한다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 5,
+"area": "역사",
+"title": "산업혁명",
+"concept": "큰 변화에는 원인이 여럿이다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 6,
+"area": "역사",
+"title": "지역 근현대사",
+"concept": "지역 기록은 국가 역사의 구체적 증거가 된다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 7,
+"area": "일반사회",
+"title": "중고 거래",
+"concept": "계약은 말로도 성립하지만 기록이 분쟁을 막는다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 8,
+"area": "일반사회",
+"title": "축제 음료 값",
+"concept": "수요와 공급이 값을 정한다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 9,
+"area": "일반사회",
+"title": "학생 자치",
+"concept": "대표는 의견을 모으는 절차로 정당성을 얻는다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 10,
+"area": "일반사회",
+"title": "청소년 근로",
+"concept": "청소년도 근로 계약과 최저임금의 보호를 받는다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 11,
+"area": "지리",
+"title": "기후와 농업",
+"concept": "기후 변화는 재배 작물을 바꾼다"
+},
+{
+"grade": "중급",
+"subject": "사회",
+"no": 12,
+"area": "일반사회",
+"title": "공공장소 규칙",
+"concept": "규칙은 서로 다른 권리를 조정한다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 1,
+"area": "자연",
+"title": "급식 잔반",
+"concept": "남긴 음식은 버리는 데도 자원이 든다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 2,
+"area": "자신",
+"title": "게임 시간 약속",
+"concept": "스스로 정한 약속이 오래 지켜진다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 3,
+"area": "자신",
+"title": "실수 인정",
+"concept": "실수를 먼저 말하면 믿음을 지킨다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 4,
+"area": "타인",
+"title": "단톡방 말",
+"concept": "글로 쓴 말은 표정이 없어 오해가 생긴다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 5,
+"area": "타인",
+"title": "거절하는 말",
+"concept": "까닭을 말하는 거절은 관계를 지킨다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 6,
+"area": "공동체",
+"title": "분리배출 당번",
+"concept": "맡은 일을 지키면 모두가 편해진다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 7,
+"area": "공동체",
+"title": "공용 물건",
+"concept": "함께 쓰는 물건은 다음 사람을 생각해 쓴다"
+},
+{
+"grade": "초급",
+"subject": "도덕",
+"no": 8,
+"area": "자연",
+"title": "반려식물",
+"concept": "생명을 돌보는 일은 꾸준함이 필요하다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 1,
+"area": "자신",
+"title": "스마트폰과 잠",
+"concept": "자기 전 화면 사용은 잠을 늦춘다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 2,
+"area": "자신",
+"title": "진로 선택",
+"concept": "선택에는 가치의 우선순위가 담긴다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 3,
+"area": "타인",
+"title": "사과의 조건",
+"concept": "사과는 인정, 책임, 다짐이 있어야 전해진다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 4,
+"area": "타인",
+"title": "차이 존중",
+"concept": "다른 의견도 근거가 있으면 존중해야 한다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 5,
+"area": "공동체",
+"title": "공정한 선발",
+"concept": "공정은 같은 기준을 미리 알리는 것이다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 6,
+"area": "공동체",
+"title": "기부의 확인",
+"concept": "좋은 뜻도 결과를 확인해야 책임을 다한다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 7,
+"area": "자연",
+"title": "일회용 컵",
+"concept": "편리함의 비용은 다른 곳에서 치러진다"
+},
+{
+"grade": "중급",
+"subject": "도덕",
+"no": 8,
+"area": "자연",
+"title": "학교 생태",
+"concept": "작은 생태계도 여러 생물이 이어져 있다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 1,
+"area": "디지털 사회와 인공지능",
+"title": "AI 분류 실험",
+"concept": "AI는 배운 데이터만큼만 가린다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 2,
+"area": "디지털 사회와 인공지능",
+"title": "라면 순서도",
+"concept": "알고리즘은 빠짐없는 순서다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 3,
+"area": "인간 발달과 주도적 삶",
+"title": "나의 하루 시간표",
+"concept": "시간을 적어 보면 쓰는 곳이 보인다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 4,
+"area": "인간 발달과 주도적 삶",
+"title": "용돈 기록장",
+"concept": "기록하면 계획적으로 쓸 수 있다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 5,
+"area": "생활환경과 지속가능한 선택",
+"title": "간식 영양표시",
+"concept": "영양표시로 간식을 견줄 수 있다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 6,
+"area": "생활환경과 지속가능한 선택",
+"title": "옷 세탁 표시",
+"concept": "세탁 표시를 따르면 옷이 오래간다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 7,
+"area": "기술적 문제해결과 혁신",
+"title": "종이 의자",
+"concept": "접고 세운 구조가 무게를 버틴다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 8,
+"area": "기술적 문제해결과 혁신",
+"title": "불편 발명 노트",
+"concept": "발명은 불편을 구체적으로 적는 데서 시작한다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 9,
+"area": "지속가능한 기술과 융합",
+"title": "태양광 자동차",
+"concept": "빛의 세기에 따라 태양 전지가 내는 힘이 달라진다"
+},
+{
+"grade": "초급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 10,
+"area": "지속가능한 기술과 융합",
+"title": "자동 물주기",
+"concept": "심지는 물을 천천히 옮긴다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 1,
+"area": "디지털 사회와 인공지능",
+"title": "추천 알고리즘",
+"concept": "추천은 내 기록을 바탕으로 한다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 2,
+"area": "디지털 사회와 인공지능",
+"title": "비밀번호",
+"concept": "긴 비밀번호일수록 풀기 어렵다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 3,
+"area": "디지털 사회와 인공지능",
+"title": "데이터 시각화",
+"concept": "그래프의 축이 해석을 바꾼다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 4,
+"area": "인간 발달과 주도적 삶",
+"title": "가족 일 나누기",
+"concept": "일을 기록하면 공정하게 나눌 수 있다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 5,
+"area": "생활환경과 지속가능한 선택",
+"title": "식품 표시",
+"concept": "원재료는 많이 들어간 순서로 적는다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 6,
+"area": "생활환경과 지속가능한 선택",
+"title": "가계부",
+"concept": "고정 지출과 변동 지출을 나눠야 줄일 곳이 보인다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 7,
+"area": "기술적 문제해결과 혁신",
+"title": "3D 설계",
+"concept": "설계도는 치수가 있어야 만들 수 있다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 8,
+"area": "기술적 문제해결과 혁신",
+"title": "다리 구조",
+"concept": "트러스 구조는 힘을 나눠 받는다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 9,
+"area": "지속가능한 기술과 융합",
+"title": "센서 화분",
+"concept": "센서 값으로 물 줄 때를 정할 수 있다"
+},
+{
+"grade": "중급",
+"subject": "실과 · 기술·가정 · 정보",
+"no": 10,
+"area": "지속가능한 기술과 융합",
+"title": "적정기술 정수",
+"concept": "쉽게 구할 재료로도 물을 맑게 할 수 있다"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 1,
+"area": "동아리",
+"title": "운동장 그늘막",
+"concept": "재고 기록해 학교를 바꾼 열정",
+"deck": "jung"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 2,
+"area": "자율·자치",
+"title": "급식 잔반 줄이기",
+"concept": "기록으로 잔반을 줄인 과정"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 3,
+"area": "진로",
+"title": "병원 대기 시간",
+"concept": "진로 관심을 관찰로 증명하기"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 4,
+"area": "교과 수업",
+"title": "수행평가 발표",
+"concept": "교과 개념을 생활에 쓴 경험"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 5,
+"area": "동아리",
+"title": "학교 소음 지도",
+"concept": "측정으로 문제를 드러낸 경험"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 6,
+"area": "자율·자치",
+"title": "등굣길 안전",
+"concept": "관찰과 제안으로 안전을 바꾼 경험"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 7,
+"area": "진로",
+"title": "지역 기업 탐방",
+"concept": "탐방에서 얻은 질문으로 진로를 좁힌 경험"
+},
+{
+"grade": "중급",
+"subject": "학교 활동",
+"no": 8,
+"area": "봉사",
+"title": "도서관 정리",
+"concept": "봉사의 결과를 숫자로 보인 경험"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 1,
+"area": "공통",
+"title": "AI 답 확인하기",
+"concept": "AI 시대에 본인의 경쟁력은 무엇입니까?",
+"deck": "go"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 2,
+"area": "공통",
+"title": "결론부터 보고",
+"concept": "보고를 어떻게 합니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 3,
+"area": "공통",
+"title": "협업 갈등",
+"concept": "동료와 갈등을 푼 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 4,
+"area": "공통",
+"title": "실패 경험",
+"concept": "실패에서 배운 것은 무엇입니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 5,
+"area": "공통",
+"title": "데이터로 제안",
+"concept": "숫자로 설득한 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 6,
+"area": "공통",
+"title": "고객 불만",
+"concept": "고객 불만을 해결한 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 7,
+"area": "공통",
+"title": "우선순위",
+"concept": "일이 몰릴 때 어떻게 합니까?"
+},
+{
+"grade": "고급",
+"subject": "취업 공통",
+"no": 8,
+"area": "공통",
+"title": "재취업·이직",
+"concept": "공백 기간에 무엇을 했습니까? / 왜 옮기려 합니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 9,
+"area": "기획·마케팅",
+"title": "캠페인 효과",
+"concept": "성과를 어떻게 증명합니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 10,
+"area": "영업",
+"title": "거래처 설득",
+"concept": "고객을 설득한 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 11,
+"area": "개발",
+"title": "장애 대응",
+"concept": "장애를 해결한 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 12,
+"area": "데이터 분석",
+"title": "대표성",
+"concept": "분석 결과를 어떻게 검증합니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 13,
+"area": "디자인",
+"title": "사용자 시험",
+"concept": "디자인 결정을 어떻게 설명합니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 14,
+"area": "생산·품질",
+"title": "불량률",
+"concept": "품질을 개선한 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 15,
+"area": "공공·행정",
+"title": "민원 안내",
+"concept": "정확한 안내를 어떻게 합니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 16,
+"area": "간호·보건",
+"title": "인수인계",
+"concept": "실수를 막는 습관이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 17,
+"area": "교육",
+"title": "수업 개선",
+"concept": "수업을 어떻게 개선했습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 18,
+"area": "연구·개발",
+"title": "실험 설계",
+"concept": "연구 결과를 어떻게 믿을 수 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 19,
+"area": "경영 지원",
+"title": "비용 절감",
+"concept": "비용을 줄인 경험이 있습니까?"
+},
+{
+"grade": "고급",
+"subject": "직무별",
+"no": 20,
+"area": "서비스",
+"title": "현장 개선",
+"concept": "현장에서 문제를 발견한 경험이 있습니까?"
+}
+]
