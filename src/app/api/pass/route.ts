@@ -2,7 +2,7 @@ import { NextResponse } from 'next/server';
 import { checkCode, isOpen } from '../../../lib/codes';
 
 export const dynamic = 'force-dynamic';
-export async function GET() { return NextResponse.json({ open: isOpen() }); }
+export async function GET() { return NextResponse.json({ open: isOpen(), ai: !!process.env.ANTHROPIC_API_KEY }); }
 export async function POST(req: Request) {
   const { code } = (await req.json().catch(() => ({}))) as { code?: string };
   if (isOpen()) return NextResponse.json({ open: true });

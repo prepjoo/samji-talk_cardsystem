@@ -4,11 +4,12 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { Card, CardSet, DECKS, QCARDS, Step } from '../lib/decks';
 import { addLog, loadPass, saveMine } from '../lib/store';
+import { copyText } from '../lib/prompt';
 import type { Mode } from './Table';
 
 const DOT = ['', 'd1', 'd2', 'd3'];
 
-export default function After({ deckId, set, mode, step, cards, sec, mine, onMine, canPass, onNext, nextLabel }: { deckId: string; set: CardSet; mode: Mode; step?: Step; cards: Card[]; sec?: number; mine: Record<string, string>; onMine: () => void; canPass: boolean; onNext?: () => void; nextLabel?: string }) {
+export default function After({ deckId, set, mode, step, cards, sec, mine, onMine, canPass, aiOn, onNext, nextLabel }: { deckId: string; set: CardSet; mode: Mode; step?: Step; cards: Card[]; sec?: number; mine: Record<string, string>; onMine: () => void; canPass: boolean; aiOn: boolean; onNext?: () => void; nextLabel?: string }) {
   const deck = DECKS[deckId];
   const [left, setLeft] = useState<number | null>(null);
   const [rec, setRec] = useState<MediaRecorder | null>(null);
@@ -17,6 +18,7 @@ export default function After({ deckId, set, mode, step, cards, sec, mine, onMin
   const [edit, setEdit] = useState<string | null>(null);
   const [draft, setDraft] = useState('');
   const [ai, setAi] = useState<{ busy?: boolean; text?: string; err?: string }>({});
+  const [copied, setCopied] = useState<'' | 'ok' | 'show'>('');
   const timer = useRef<ReturnType<typeof setInterval> | null>(null);
   const top = useRef<HTMLDivElement>(null);
   useEffect(() => { top.current?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); return () => { if (timer.current) clearInterval(timer.current); }; }, []);
@@ -44,7 +46,17 @@ export default function After({ deckId, set, mode, step, cards, sec, mine, onMin
     } catch { setAi({ err: '연결이 끊겼습니다. 잠시 뒤에 다시 해 주세요.' }); }
   };
   const threes = cards.filter((c) => c.n === 3);
-  const balance = (QCARDS[deckId === 'book' ? 'jung' : deckId] || []).filter((q) => q.kind === '균형체크 카드');
+  const qset = QCARDS[deckId === 'book' ? 'jung' : deckId] || [];
+  // 놓은 카드에 들어 있는 번호마다, 그 등급 질문 카드의 '나에게 묻는' 질문을 그대로 꺼냅니다.
+  const checks = [1, 2, 3].filter((n) => cards.some((c) => c.n === n)).map((n) => {
+    const q = qset.find((x) => x.kind === '세 마디 질문 카드' && x.front[0] === String(n));
+    const L = (q?.back || '').split('\n'); const i = L.findIndex((l) => l.startsWith('나에게'));
+    const qs: string[] = []; if (i >= 0) for (const l of L.slice(i + 1)) { if (l.trim().startsWith('·')) qs.push(l.trim().slice(1).trim()); else if (qs.length) break; }
+    return { n, name: q?.front[1] || '', qs };
+  }).filter((x) => x.qs.length);
+  const prompt = copyText(deck.grade, mode === 'bundle' ? '' : set.question || '', lines);
+  const copy = async () => { try { await navigator.clipboard.writeText(prompt); setCopied('ok'); } catch { setCopied('show'); } };
+  const balance = qset.filter((q) => q.kind === '균형체크 카드');
 
   return (
     <section className="after" ref={top}>
@@ -64,6 +76,18 @@ export default function After({ deckId, set, mode, step, cards, sec, mine, onMin
             {audio && <p className="tip">녹음은 이 화면에서만 다시 들을 수 있고, 어디에도 저장되지 않습니다.</p>}
           </div>
         </>
+      )}
+      {checks.length > 0 && (
+        <div className="checks">
+          <h3>나에게 묻기</h3>
+          <p>질문 카드의 질문으로 내 말을 스스로 살펴봐요. 점수는 없어요.</p>
+          {checks.map((c) => (
+            <div key={c.n} className="checkgrp">
+              <b><i className={`dot ${DOT[c.n]}`}>{c.n}</i> {c.name}</b>
+              <ul>{c.qs.map((q, i) => <li key={i}><label><input type="checkbox" /> <span>{q}</span></label></li>)}</ul>
+            </div>
+          ))}
+        </div>
       )}
       {mode === 'bundle' && (
         <div className="bal">
@@ -95,14 +119,19 @@ export default function After({ deckId, set, mode, step, cards, sec, mine, onMin
             </div>
           )}
           <div>
-            <h3>AI 꼬리질문</h3>
+            <h3>꼬리질문 받기</h3>
             <p>AI는 답을 써 주지 않고, 빈 곳을 묻기만 합니다.{deck.grade === '초급' ? ' 보호자와 함께 써요.' : ''}</p>
-            <button className="btn" onClick={ask} disabled={ai.busy}>{ai.busy ? '묻는 중…' : '꼬리질문 받기'}</button>
+            <div className="row">
+              {aiOn && <button className="btn" onClick={ask} disabled={ai.busy}>{ai.busy ? '묻는 중…' : '여기서 AI에게 받기'}</button>}
+              <button className="btn" onClick={copy}>부탁 글 복사</button>
+            </div>
+            {copied === 'ok' && <p className="tip" role="status">복사했어요. 평소 쓰는 AI 대화창에 붙여 넣으세요. AI가 답을 써 주면 “질문만 해 줘”라고 다시 말해요.</p>}
+            {copied === 'show' && <><p className="tip">자동 복사가 막혀 있어요. 아래 글을 길게 눌러 복사하세요.</p><textarea className="copybox" readOnly value={prompt} rows={6} onFocus={(e) => e.currentTarget.select()} /></>}
             {ai.text && <div className="aibox">{ai.text.split('\n').filter(Boolean).map((l, i) => <p key={i}>{l}</p>)}</div>}
             {ai.err && <p className="warn">{ai.err}</p>}
           </div>
         </div>
-      ) : <p className="tip">이용권이 있으면 내 3으로 바꾸기, 녹음, AI 꼬리질문을 쓸 수 있어요. <Link href="/pass">이용권 넣기</Link></p>)}
+      ) : <p className="tip">이용권이 있으면 내 3으로 바꾸기, 녹음, 꼬리질문 받기를 쓸 수 있어요. <Link href="/pass">이용권 넣기</Link></p>)}
       {onNext && <button className="btn gold next" onClick={onNext}>{nextLabel || '다음으로'}</button>}
     </section>
   );

@@ -69,7 +69,7 @@ function scatter(n: number, free: Plan['free'], neat = false): { x: number; y: n
 const DOT = ['', 'd1', 'd2', 'd3'];
 const JONG = ['', '종宗', '인因', '유喩'];
 
-export default function Table({ deckId, set, mode, step, mine, onMine, canPass, onNext, nextLabel }: { deckId: string; set: CardSet; mode: Mode; step?: Step; mine: Record<string, string>; onMine: () => void; canPass: boolean; onNext?: () => void; nextLabel?: string }) {
+export default function Table({ deckId, set, mode, step, mine, onMine, canPass, aiOn, onNext, nextLabel }: { deckId: string; set: CardSet; mode: Mode; step?: Step; mine: Record<string, string>; onMine: () => void; canPass: boolean; aiOn: boolean; onNext?: () => void; nextLabel?: string }) {
   const wrap = useRef<HTMLDivElement>(null);
   const [width, setWidth] = useState(1200);
   const tall = width < 760;
@@ -277,7 +277,7 @@ export default function Table({ deckId, set, mode, step, mine, onMine, canPass, 
           <p className="tip">카드를 끌어서 옮기거나, 한 번 눌러 고른 뒤 단추로 보냅니다. 두 번 누르면 뒤집힙니다.</p>
         </div>
       )}
-      {done && <After deckId={deckId} set={set} mode={mode} step={step} cards={mode === 'sort' || mode === 'free' ? [] : spoken} sec={pl.sec} mine={mine} onMine={onMine} canPass={canPass} onNext={onNext} nextLabel={nextLabel} />}
+      {done && <After deckId={deckId} set={set} mode={mode} step={step} cards={mode === 'sort' || mode === 'free' ? [] : spoken} sec={pl.sec} mine={mine} onMine={onMine} canPass={canPass} aiOn={aiOn} onNext={onNext} nextLabel={nextLabel} />}
     </div>
   );
 }

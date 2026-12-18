@@ -12,10 +12,10 @@ export default function Play({ deckId }: { deckId: string }) {
   const deck = DECKS[deckId]; const sets = setsOf(deckId);
   const [pick, setPick] = useState<Pick>({ set: sets[0].id, mode: 'step', step: 's1' });
   const [pass, setPass] = useState<Pass>({}); const [mine, setMine] = useState<Record<string, string>>({}); const [done, setDone] = useState<Record<string, string>>({});
-  const [qopen, setQopen] = useState(false); const [ready, setReady] = useState(false);
+  const [qopen, setQopen] = useState(false); const [aiOn, setAiOn] = useState(false); const [ready, setReady] = useState(false);
   useEffect(() => {
     setMine(loadMine()); setDone(loadDone());
-    fetch('/api/pass').then((r) => r.json()).then((j) => setPass(j.open ? { open: true } : loadPass())).catch(() => setPass(loadPass())).finally(() => setReady(true));
+    fetch('/api/pass').then((r) => r.json()).then((j) => { setAiOn(!!j.ai); setPass(j.open ? { open: true } : loadPass()); }).catch(() => setPass(loadPass())).finally(() => setReady(true));
   }, []);
   const set = deck.sets[pick.set]; const steps = useMemo(() => stepsOf(deckId, set), [deckId, set]);
   const step = steps.find((s) => s.id === pick.step);
@@ -60,7 +60,7 @@ export default function Play({ deckId }: { deckId: string }) {
       {locked ? (
         <div className="lock"><h2>이 세트는 카드를 산 분께 열립니다</h2><p>카드 상자 안의 코드나 이용권 코드를 넣으면 바로 열립니다. 기본형 카드는 누구나 해 볼 수 있어요.</p><Link className="btn gold" href="/pass">코드 넣기</Link></div>
       ) : pick.mode === 'ask' ? <Ask /> : (
-        <Table key={`${pick.set}-${pick.mode}-${pick.step}`} deckId={deckId} set={set} mode={pick.mode} step={step} mine={mine} onMine={refresh} canPass={hasPass(pass)}
+        <Table key={`${pick.set}-${pick.mode}-${pick.step}`} deckId={deckId} set={set} mode={pick.mode} step={step} mine={mine} onMine={refresh} canPass={hasPass(pass)} aiOn={aiOn}
           onNext={next ? () => { refresh(); setPick({ set: pick.set, mode: next.mode, step: next.step }); window.scrollTo({ top: 0, behavior: 'smooth' }); } : undefined} nextLabel={next ? `다음: ${next.label}` : undefined} />
       )}
       {qopen && (

@@ -17,7 +17,7 @@
 
 ## Vercel에 넣는 비밀 값 (저장소와 대화창에는 적지 않습니다)
 
-- `ANTHROPIC_API_KEY` AI 꼬리질문에 필요
+- `ANTHROPIC_API_KEY` 앱 안에서 AI 꼬리질문을 받을 때만 필요. 없으면 그 단추만 숨고, '부탁 글 복사'로 자기 AI에 묻게 합니다
 - `PASS_CODES` 이용권 코드. 쉼표로 여러 개
 - `DECK_CODES` 카드 상자 코드. `cho:코드,jung:코드,go:코드,book:코드`
 
